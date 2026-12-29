@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Shorts Studio"
+  short_description: "Create one-minute 3D explainers for YouTube Shorts"
+  default_prompt: "Use $create-3d-shorts to make a 60-second 3D YouTube Short about how a zipper works."
